@@ -312,8 +312,8 @@ qr-shield/
 **Basic Installation:**
 
 ```bash
-git clone https://github.com/dreamed000/QR-SHIELD.git
-cd qr-shield
+git clone https://github.com/Dream-Drafted/QR-SHIELD.git
+cd QR-SHIELD
 pip install -r requirements.txt
 python qrshield.py
 ```
